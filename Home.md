@@ -1,17 +1,32 @@
 # Welcome to the ESP-8266 crash course (or how to make an internet of robots)
 
 
+These workshops are designed to explore technology in a fun way. Beginners will benefit from seeing the insides of an application of a mechatronic device connected to the cloud. Programmers and hobbyists will have a chance to explore the coolest technology in the market by using the nodeMCU chip in an application. We will use Arduino IDE to program a micro-controller that was specifically designed for IOT. 
+These three separate workshops are designed to be complementary. If somebody only wants to come only to one of them it is fine, but the content of them will not repeat in the others. By the end of the third session, we will be assembling a small robot that is controlled via wifi both locally or remotely. 
+We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
+
+工作坊介绍
+该系列工作坊是为了让大家在乐趣中体验科技。初学者会学习到连接到云端电子设备的设计。懂编程的程序员和爱好者将会用到nodeMCU芯片来设计市场上炫酷的科技。工作坊中，我们也会用到 Arduino IDE来编写特别针对物联网的微控制器。
+
+这三个分开的工作坊的课程设计是互补的。如果有人只能参加其中一个是允许的，但是三个课程的内容不会重复。在三个课程结束后，我们会做一个通过wifi链接小机器人，并且可以在本地和远程控制。
+
+We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
+编程和电子将在工作坊里占很重要的一部分。对不会编程的人，我们也会提供编程例子和样品，以供复制。材料包括nodeMCU，面包板，一些舵机和传感器，用来做一些小的能动的机器人。
+
+
+
+
 
 ### Topics Covered
 
  * Internet Protocol Addresses
  * IPv4 against IPv6
  * The concept behind the Internet of things
-----
+
  * LAN against WAN
  * Access Point against Client
  * HTML, CSS and JS
-----
+
 
 
 ### Instructions for the Instructions
@@ -30,10 +45,6 @@ If you are an instructor and you are planning to run a short workshop, you might
 - We are testing the tips for mac and windows at this page: http://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html
 - If you have the unfortunate combination of a WCH340G driver and El Capitan OSX version, you might run into some trouble unless you perform a dark hack described here: http://www.microcontrols.org/arduino-uno-clone-ch340-ch341-chipset-usb-drivers/
 
-### Pictures of different setups
-![Setup with servos](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/6.jpg)
-![Mechanical goodies](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/7.jpg)
-![Setup with DC motors](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/8.jpg)
 ### First Session: Internet of Things (or "Networking 101")
 
 I.O.T. Workshop structure:
@@ -41,16 +52,16 @@ I.O.T. Workshop structure:
 2， Short demonstration of HTML and JavaScript in a Webserver and Over The Air updates
 
 3， Create your own HTML code to be hosted in your ESP8266
-4,    Control a physical object via a web page
-5,    Update Over The Air (OTA) from your nodeMCU
+4,  Control a physical object via a web page
+5,  Update Over The Air (OTA) from your nodeMCU
 
 物联网工作坊结构：
 
 1， 物联网以及网络介绍
 2， HTML以及 JavaScript展示以及在网页服务器中更新
 3， 编写自己的HTML程序，并运用在你的ESP8266中
-4,    通过网页控制实体物品
-5,    从你的nodeMCU更新进度
+4,  通过网页控制实体物品
+5,  从你的nodeMCU更新进度
 
 
 ![Session 1](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/1.jpg)
@@ -63,16 +74,16 @@ Robot Workshop structure:
 1， Introduction to microcontrollers and definitions of robots
 2， Short demonstration of sensors, actuators and software
 3， Deploying a development environment
-4,    Use code examples to experiment with the ESP8266 microcontroller
-5,     Customize your own code and upload it to your nodeMCU
+4,  Use code examples to experiment with the ESP8266 microcontroller
+5,  Customize your own code and upload it to your nodeMCU
 
 机器人工作坊结构:
 1， 微控制器介绍和机器人定义
 2， 舵机，执行器以及软件
 
-3， 编程环境部署
-4,    用程序例子来试验ESP8266微控制器
-5,     编写你自己的程序，并上传到你的nodeMCU
+3，编程环境部署
+4, 用程序例子来试验ESP8266微控制器
+5, 编写你自己的程序，并上传到你的nodeMCU
 
 
 ### Third Session: Internet of Robots (or "Let's get creative")
@@ -105,6 +116,18 @@ Internet Of Robots Workshop structure:
 ### Wiring
 
 ![Wiring Diagram](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/9.jpg)
+
+
+
+### Pictures of different setups
+
+Setup with servos
+![Setup with servos](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/6.jpg)
+Mech kit ready for NodeMCU
+![Mechanical goodies](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/7.jpg)
+Setup with DC motors
+![Setup with DC motors](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/8.jpg)
+
 
 
 ### Additional Resources
