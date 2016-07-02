@@ -2,7 +2,9 @@
 
 
 These workshops are designed to explore technology in a fun way. Beginners will benefit from seeing the insides of an application of a mechatronic device connected to the cloud. Programmers and hobbyists will have a chance to explore the coolest technology in the market by using the nodeMCU chip in an application. We will use Arduino IDE to program a micro-controller that was specifically designed for IOT. 
+
 These three separate workshops are designed to be complementary. If somebody only wants to come only to one of them it is fine, but the content of them will not repeat in the others. By the end of the third session, we will be assembling a small robot that is controlled via wifi both locally or remotely. 
+
 We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
 
 工作坊介绍
@@ -11,6 +13,7 @@ We will use intensively programming and electronics but there will be code examp
 这三个分开的工作坊的课程设计是互补的。如果有人只能参加其中一个是允许的，但是三个课程的内容不会重复。在三个课程结束后，我们会做一个通过wifi链接小机器人，并且可以在本地和远程控制。
 
 We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
+
 编程和电子将在工作坊里占很重要的一部分。对不会编程的人，我们也会提供编程例子和样品，以供复制。材料包括nodeMCU，面包板，一些舵机和传感器，用来做一些小的能动的机器人。
 
 
