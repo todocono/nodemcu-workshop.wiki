@@ -3,6 +3,9 @@
 
 These workshops are designed to explore technology in a fun way. Beginners will benefit from seeing the insides of an application of a mechatronic device connected to the cloud. Programmers and hobbyists will have a chance to explore the coolest technology in the market by using the nodeMCU chip in an application. We will use Arduino IDE to program a micro-controller that was specifically designed for IOT. 
 
+![nodemcu](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/nodemcu.jpg)
+
+
 These three separate workshops are designed to be complementary. If somebody only wants to come only to one of them it is fine, but the content of them will not repeat in the others. By the end of the third session, we will be assembling a small robot that is controlled via wifi both locally or remotely. 
 
 We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
