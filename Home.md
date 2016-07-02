@@ -107,7 +107,7 @@ ESPbotino, available at https://github.com/GUOJI/ESPbotino allows you to flash y
 
 ### Materials needed
 
-You will need a nodeMCU board
+You will need a nodeMCU board and some goodies to connect to it. Mostly because we are trying to make a physical world digitally connected. Or a digital world physical. We made from monkeys that express their happiness to robots that patrol. It's up to you what to create. Here is a list of our particular workshop.
 
 ![Materials Needed](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/5.jpg)
 
@@ -115,8 +115,15 @@ You will need a nodeMCU board
 
  * Text editor (recommended) http://atom.io
 
+ * Portable Arduino 1.6.8 bundled with websockets and ESP 2.3.0 w/data upload  http://kodingkreators.com/files/arduino-nodemcu-WIN.zip
 
-### Wiring
+ * Portable Arduino 1.6.8 bundled with websockets and ESP 2.3.0 w/data upload  http://kodingkreators.com/files/arduino-nodemcu-OSX.zip
+
+ * Chrome browser or similar https://www.google.com/chrome/
+
+
+
+### Wiring diagram for the nodeMCU
 
 ![Wiring Diagram](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/9.jpg)
 
