@@ -8,6 +8,7 @@ These three separate workshops are designed to be complementary. If somebody onl
 We will use intensively programming and electronics but there will be code examples and samples to just copy. Materials include a nodeMCU, a protoboard and a set of servos and sensors that will allow to create a small living creature. 
 
 工作坊介绍
+
 该系列工作坊是为了让大家在乐趣中体验科技。初学者会学习到连接到云端电子设备的设计。懂编程的程序员和爱好者将会用到nodeMCU芯片来设计市场上炫酷的科技。工作坊中，我们也会用到 Arduino IDE来编写特别针对物联网的微控制器。
 
 这三个分开的工作坊的课程设计是互补的。如果有人只能参加其中一个是允许的，但是三个课程的内容不会重复。在三个课程结束后，我们会做一个通过wifi链接小机器人，并且可以在本地和远程控制。
@@ -22,7 +23,7 @@ We will use intensively programming and electronics but there will be code examp
 
 ### Instructions for the Instructions
 
-This is an experiment to see how can High Tech can be taught in a very short period. The workshop is designed to optimize the learning experience
+This is an experiment to see how can High Tech can be taught in a very short period. The workshop is designed to optimize the learning experience.
 
 ### 0 - First Setup of NodeMCU
 
@@ -44,10 +45,10 @@ If you are an instructor and you are planning to run a short workshop, you might
 ### 1 - First Session: Internet of Things (or "Networking 101")
 
 I.O.T. Workshop structure:
+
 1， Introduction to Internet of things and networking
 
 2， Short demonstration of HTML and JavaScript in a Webserver and Over The Air updates
-
 
 3， Create your own HTML code to be hosted in your ESP8266
 
@@ -101,7 +102,7 @@ Robot Workshop structure:
 ![Session 2](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/2.jpg)
 
 
-### Third Session: Internet of Robots (or "Let's get creative")
+### 3 - Third Session: Internet of Robots (or "Let's get creative")
 
 
 Internet Of Robots Workshop structure:
@@ -127,7 +128,7 @@ Internet Of Robots Workshop structure:
 ![Session 3](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/3.jpg)
 
 
-### User Code Diagram (or "Where do I write")
+### 5 - User Code Diagram (or "Where do I write... ")
 
 ESPbotino, available at https://github.com/GUOJI/ESPbotino allows you to flash your MCU and connect to the local WIFI. It will then enter to a local HTML file that updates the MCU at a flashy speed through websockets. All you need to do is open the local page called loop.html. We made a local copy on this repo, situated at the directory ESPbotino on the master branch.
 
@@ -154,6 +155,12 @@ You will need a nodeMCU board and some goodies to connect to it. Mostly because 
 
 
 ### Wiring diagram for the nodeMCU
+
+You can connect wires like this diagram or try other combinations. Known issues are:
+
+ * pins SDx are actually tricky for beginners
+ * AD0 is calculated for a 1 volt input and it is the only pin you can perform analogRead()
+ * D8 can be used with a servo. But if it's used with an LED, after a restart the device won't boot up again unless the LED is disconnected.
 
 ![Wiring Diagram](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/9.jpg)
 
