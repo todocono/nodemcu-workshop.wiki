@@ -125,17 +125,24 @@ You will need a nodeMCU board
 ### Pictures of different setups
 
 Setup with servos
+
 ![Setup with servos](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/6.jpg)
+
 Mech kit ready for NodeMCU
+
 ![Mechanical goodies](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/7.jpg)
+
 Setup with DC motors
+
 ![Setup with DC motors](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/8.jpg)
+
 
 
 
 ### Additional Resources
  * Excellent video game to explain HTML code https://eraseallkittens.com/en/play/ 
  * THE forum to ask and learn about ESP8266 http://esp8266.com
+ * Arduino has a nice reference page for it's language: https://www.arduino.cc/en/Reference/HomePage
 
 ### Credits
 
