@@ -72,20 +72,21 @@ I.O.T. Workshop structure:
 ![Session 1](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/1.jpg)
 
 ### Topics discussed: 
-IP, IPv4, IPv6, DHCP, LAN, WAN, AP, STA, HTML, JS, CSS
+IP, IPv6, DHCP, LAN, WAN, AP, STA, HTML, JS, CSS, <h a ref>
 
-### Second Session: Robots (or "How microcontrollers work")
 
+
+### Second Session: Robots (or "How micro-controllers work")
 
 Robot Workshop structure:
 
-1， Introduction to microcontrollers and definitions of robots
+1， Introduction to micro-controllers and definitions of robots
 
 2， Short demonstration of sensors, actuators and software
 
 3， Deploying a development environment
 
-4,  Use code examples to experiment with the ESP8266 microcontroller
+4,  Use code examples to experiment with the ESP8266 micro-controller
 
 5,  Customize your own code and upload it to your nodeMCU
 
@@ -103,6 +104,8 @@ Robot Workshop structure:
 
 ![Session 2](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/2.jpg)
 
+### Topics discussed: 
+MCU, RAM, ROM, EEPROM, RTOS, ALU, SERIAL, ms, us, pinMode, digitalWrite, analogWrite, PWM, ADC, AnalogRead
 
 ### 3 - Third Session: Internet of Robots (or "Let's get creative")
 
@@ -130,7 +133,11 @@ Internet Of Robots Workshop structure:
 ![Session 3](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/3.jpg)
 
 
-### 5 - User Code Diagram (or "Where do I write... ")
+### Topics discussed: 
+SERVER, CLIENT, RFTP, HTTP, REQUEST, WS, JS
+
+
+### 4 - User Code Diagram (or "Where do I write... ")
 
 ESPbotino, available at https://github.com/GUOJI/ESPbotino allows you to flash your MCU and connect to the local WIFI. It will then enter to a local HTML file that updates the MCU at a flashy speed through websockets. All you need to do is open the local page called loop.html. We made a local copy on this repo, situated at the directory ESPbotino on the master branch.
 
@@ -138,13 +145,13 @@ ESPbotino, available at https://github.com/GUOJI/ESPbotino allows you to flash y
 
 
 
-### Materials needed
+### 5 - Materials needed
 
 You will need a nodeMCU board and some goodies to connect to it. Mostly because we are trying to make a physical world digitally connected. Or a digital world physical. We made from monkeys that express their happiness to robots that patrol. It's up to you what to create. Here is a list of our particular workshop.
 
 ![Materials Needed](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/5.jpg)
 
-### Software needed
+### 6 - Software needed
 
  * Text editor (recommended) http://atom.io
 
@@ -156,7 +163,7 @@ You will need a nodeMCU board and some goodies to connect to it. Mostly because 
 
 
 
-### Wiring diagram for the nodeMCU
+### 7 - Wiring diagram for the nodeMCU
 
 You can connect wires like this diagram or try other combinations. Known issues are:
 
@@ -168,7 +175,7 @@ You can connect wires like this diagram or try other combinations. Known issues 
 
 
 
-### Pictures of different setups
+### 8 - Pictures of different setups
 
 Setup with servos
 
@@ -185,12 +192,12 @@ Setup with DC motors
 
 
 
-### Additional Resources
+### 9 - Additional Resources
  * Excellent video game to explain HTML code https://eraseallkittens.com/en/play/ 
  * THE forum to ask and learn about ESP8266 http://esp8266.com
  * Arduino has a nice reference page for it's language: https://www.arduino.cc/en/Reference/HomePage
 
-### Credits
+### 10 - Credits
 
 Let us know if you are interested in spreading the impact of technology. May be you would like to edit this, be part of the team or improve this project. Just send an email to todocono [at] gmail.com
 
