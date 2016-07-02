@@ -47,8 +47,8 @@ If you have the unfortunate combination of a WCH340G driver and El Capitan OSX v
  * THE forum to ask and learn about ESP8266 http://esp8266.com
 
 ### Credits
-* Rudi Cossovich - content
-* Jack Guo Ji - software
+* Rudi Cossovich - idea, content & material preparation 
+* Jack Guo Ji - idea & software
 * Ivan Grokhotkov - ninja tips about how to use Arduino & ESP
 * Aven Le Zhou - content, material preparation and testing
 * Paul Wong - how not to die installing 
