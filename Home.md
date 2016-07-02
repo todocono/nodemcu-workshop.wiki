@@ -193,6 +193,7 @@ Setup with DC motors
 
 
 ### 9 - Additional Resources
+
  * Excellent video game to explain HTML code https://eraseallkittens.com/en/play/ 
  * THE forum to ask and learn about ESP8266 http://esp8266.com
  * Arduino has a nice reference page for it's language: https://www.arduino.cc/en/Reference/HomePage
@@ -205,4 +206,4 @@ Let us know if you are interested in spreading the impact of technology. May be 
 * Jack Guo Ji - idea & software
 * Ivan Grokhotkov - ninja tips about how to use Arduino & ESP
 * Aven Le Zhou - content, material preparation and testing
-* Paul Wong - how not to die installing 
+* Paul Wong - how not to die installing a driver
