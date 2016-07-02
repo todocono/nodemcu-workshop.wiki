@@ -71,6 +71,7 @@ I.O.T. Workshop structure:
 
 ![Session 1](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/1.jpg)
 
+#### Topics discussed: IP, IPv4, IPv6, DHCP, LAN, WAN, AP, STA, HTML, JS, CSS
 
 ### Second Session: Robots (or "How microcontrollers work")
 
