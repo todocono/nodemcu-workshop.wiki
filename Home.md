@@ -32,27 +32,39 @@ If you are an instructor and you are planning to run a short workshop, you might
 ### 0.01 - Installation
 
 - Your computer will not recognize your nodeMCU unless you install drivers for that. 
-- If you have windows 10, you might not need to install anything
+
+- If you have windows 10, you might not need to install anything.
+
 - We are testing the tips for mac and windows at this page: http://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html
+
 - If you have the unfortunate combination of a WCH340G driver and El Capitan OSX version, you might run into some trouble unless you perform a dark hack described here: http://www.microcontrols.org/arduino-uno-clone-ch340-ch341-chipset-usb-drivers/
+
 - Solving computer problems is boring and frustrating. Be patient.
 
 ### 1 - First Session: Internet of Things (or "Networking 101")
 
 I.O.T. Workshop structure:
 1， Introduction to Internet of things and networking
+
 2， Short demonstration of HTML and JavaScript in a Webserver and Over The Air updates
 
+
 3， Create your own HTML code to be hosted in your ESP8266
+
 4,  Control a physical object via a web page
+
 5,  Update Over The Air (OTA) from your nodeMCU
 
 物联网工作坊结构：
 
 1， 物联网以及网络介绍
+
 2， HTML以及 JavaScript展示以及在网页服务器中更新
+
 3， 编写自己的HTML程序，并运用在你的ESP8266中
+
 4,  通过网页控制实体物品
+
 5,  从你的nodeMCU更新进度
 
 
@@ -63,17 +75,27 @@ I.O.T. Workshop structure:
 
 
 Robot Workshop structure:
+
 1， Introduction to microcontrollers and definitions of robots
+
 2， Short demonstration of sensors, actuators and software
+
 3， Deploying a development environment
+
 4,  Use code examples to experiment with the ESP8266 microcontroller
+
 5,  Customize your own code and upload it to your nodeMCU
 
 机器人工作坊结构:
+
 1， 微控制器介绍和机器人定义
+
 2， 舵机，执行器以及软件
+
 3，编程环境部署
+
 4, 用程序例子来试验ESP8266微控制器
+
 5, 编写你自己的程序，并上传到你的nodeMCU
 
 ![Session 2](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/2.jpg)
@@ -83,15 +105,23 @@ Robot Workshop structure:
 
 
 Internet Of Robots Workshop structure:
+
 1， Introduction to a new fun concept and explore others like artificial life
+
 2， Discussion about where will it lead us in the future
+
 3,  Mix everything used in two previous sessions 
-3， Use local wifi to control your living creature from your mobile phone or computerI
+
+3， Use local wifi to control your living creature from your mobile phone or computer
 
 物联网机器人工作坊:
+
 1， 引入新的有趣的观念并且体验其他的人造生物
+
 2， 讨论未来的人类的生活
+
 3,  把前两单元的课程结合起来 
+
 4， 用本地wifi通过手机和电脑控制你的机器人
 
 ![Session 3](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/3.jpg)
