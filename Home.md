@@ -60,7 +60,7 @@ I.O.T. Workshop structure:
 
 
 ### Second Session: Robots (or "How microcontrollers work")
-![Session 2](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/2.jpg)
+
 
 Robot Workshop structure:
 1， Introduction to microcontrollers and definitions of robots
@@ -76,9 +76,11 @@ Robot Workshop structure:
 4, 用程序例子来试验ESP8266微控制器
 5, 编写你自己的程序，并上传到你的nodeMCU
 
+![Session 2](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/2.jpg)
+
 
 ### Third Session: Internet of Robots (or "Let's get creative")
-![Session 3](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/3.jpg)
+
 
 Internet Of Robots Workshop structure:
 1， Introduction to a new fun concept and explore others like artificial life
@@ -92,17 +94,26 @@ Internet Of Robots Workshop structure:
 3,  把前两单元的课程结合起来 
 4， 用本地wifi通过手机和电脑控制你的机器人
 
+![Session 3](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/3.jpg)
+
 
 ### User Code Diagram (or "Where do I write")
+
+ESPbotino, available at https://github.com/GUOJI/ESPbotino allows you to flash your MCU and connect to the local WIFI. It will then enter to a local HTML file that updates the MCU at a flashy speed through websockets. All you need to do is open the local page called loop.html. We made a local copy on this repo, situated at the directory ESPbotino on the master branch.
+
 ![User Code Diagram](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/4.jpg)
 
 
 
 ### Materials needed
 
+You will need a nodeMCU board
+
 ![Materials Needed](https://raw.githubusercontent.com/todocono/nodemcu-workshop/master/pics/5.jpg)
 
 ### Software needed
+
+ * Text editor (recommended) http://atom.io
 
 
 ### Wiring
