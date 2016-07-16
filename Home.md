@@ -197,6 +197,7 @@ Setup with DC motors
 
 ### 9 - Additional Resources
 
+ * Documentation about the Arduino IDE with ESP8266 https://github.com/esp8266/Arduino#documentation
  * Excellent video game to explain HTML code https://eraseallkittens.com/en/play/ 
  * THE forum to ask and learn about ESP8266 http://esp8266.com
  * Arduino has a nice reference page for it's language: https://www.arduino.cc/en/Reference/HomePage
